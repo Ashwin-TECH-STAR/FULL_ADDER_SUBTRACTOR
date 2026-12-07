@@ -52,7 +52,7 @@ Write the detailed procedure here
 **Output Timing Waveform**
 
 **Result:**
-<img width="1600" height="900" alt="WhatsApp Image 2026-12-07 at 2 10 06 PM" src="https://github.com/user-attachments/assets/fb6ca67f-5754-44ea-a362-df8509dff2d8" />
+
 
 
 Thus the Full Adder and Full Subtractor circuits are designed and the truth tables is verified using Quartus software.
